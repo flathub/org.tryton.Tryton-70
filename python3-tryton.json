@@ -2,7 +2,7 @@
     "name": "python3-tryton",
     "buildsystem": "simple",
     "build-commands": [
-        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"tryton[calendar]==7.0.45\" --no-build-isolation"
+        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"tryton[calendar]==7.0.46\" --no-build-isolation"
     ],
     "sources": [
         {
@@ -27,8 +27,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/31/00/43da377ccc1a06cd05ea87613761e56717dc93432bc08da0cbef8dccc147/tryton-7.0.45-py3-none-any.whl",
-            "sha256": "9576de410e6e7ecea4384bb158dae15d548eb6bdb3d64941b5a4f186a94ff712"
+            "url": "https://files.pythonhosted.org/packages/dc/ee/2d3e6300a0e4024eeba56522a7dc4ebec00b380c1d64f8eea4aba75054d1/tryton-7.0.46-py3-none-any.whl",
+            "sha256": "8af4e362e2189dd4b83e4fa70b9fff5514ca522b3afe9fe166984e41f2564d44"
         },
         {
             "type": "file",
